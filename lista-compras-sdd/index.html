@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>🛒 Lista de Compras</h1>
+            <p>Organize suas compras de maneira simples.</p>
+        </header>
+
+        <form id="form-compra">
+
+            <input
+                type="text"
+                id="nome-produto"
+                placeholder="Digite um produto..."
+                autocomplete="off"
+                aria-label="Nome do produto"
+            >
+
+            <button type="submit">Adicionar</button>
+
+        </form>
+
+        <section>
+
+            <h2>Meus produtos</h2>
+
+            <ul id="lista-produtos"></ul>
+
+            <p id="mensagem-vazia">
+                Sua lista está vazia.
+            </p>
+
+        </section>
+
+        <footer>
+            <p>Lista de Compras — Projeto SDD</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
